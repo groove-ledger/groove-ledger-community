@@ -1,0 +1,108 @@
+name: Bug report
+description: Report a problem with Groove Ledger
+title: "[Bug]: "
+labels:
+  - bug
+  - needs-review
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem with Groove Ledger.
+
+        Please provide enough information so the issue can be understood and reproduced.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Where did you find the problem?
+      options:
+        - Groove Ledger app
+        - Login / account
+        - Album list
+        - Song list
+        - Album details
+        - Artist details
+        - Cover image
+        - Listening progress
+        - Mobile / home screen shortcut
+        - Other / not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the problem.
+      placeholder: "Example: The album cover is wrong for..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      description: What should have happened instead?
+    validations:
+      required: false
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can we reproduce the issue?
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: false
+
+  - type: input
+    id: page-url
+    attributes:
+      label: Page URL
+      description: If possible, paste the Groove Ledger page URL where the issue happened.
+      placeholder: "https://app.grooveledger.com/..."
+    validations:
+      required: false
+
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      description: What device were you using?
+      options:
+        - Desktop
+        - Mobile
+        - Tablet
+        - Other / not sure
+    validations:
+      required: false
+
+  - type: input
+    id: browser
+    attributes:
+      label: Browser
+      description: Which browser were you using?
+      placeholder: "Example: Chrome, Safari, Firefox, Edge"
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Drag and drop screenshots here, if helpful.
+    validations:
+      required: false
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional notes
+      description: Anything else that may help.
+    validations:
+      required: false
