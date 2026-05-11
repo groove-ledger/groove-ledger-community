@@ -1,0 +1,9 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Groove Ledger app
+    url: https://app.grooveledger.com
+    about: Open the Groove Ledger application.
+
+  - name: Groove Ledger website
+    url: https://grooveledger.com
+    about: Visit the official Groove Ledger website.

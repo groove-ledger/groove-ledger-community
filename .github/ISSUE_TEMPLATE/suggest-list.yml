@@ -1,0 +1,103 @@
+name: Suggest a new list
+description: Suggest an album or song list to be added to Groove Ledger
+title: "[List Suggestion]: "
+labels:
+  - list-suggestion
+  - needs-review
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a new list for Groove Ledger.
+
+        Please provide as much information as possible. Lists must have a clear public source and should not be personal playlists.
+
+  - type: input
+    id: list-name
+    attributes:
+      label: List name
+      description: What is the official name of the list?
+      placeholder: "Example: Rolling Stone - The 500 Greatest Albums of All Time"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: list-type
+    attributes:
+      label: List type
+      description: What kind of list is this?
+      options:
+        - Album list
+        - Song list
+        - Mixed / Not sure
+    validations:
+      required: true
+
+  - type: input
+    id: source-url
+    attributes:
+      label: Source URL
+      description: Provide the official or best available source for the list.
+      placeholder: "https://..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: source-type
+    attributes:
+      label: Source type
+      description: What kind of source is this?
+      options:
+        - Official source
+        - Magazine / publication
+        - Book
+        - Editorial website
+        - Community generated
+        - Other / not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: why-add
+    attributes:
+      label: Why should this list be added?
+      description: Explain why this list is relevant for Groove Ledger.
+      placeholder: "This list is well-known because..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: available-data
+    attributes:
+      label: Available data
+      description: What data is available in the source?
+      value: |
+        - Rank:
+        - Artist:
+        - Album/Song title:
+        - Year:
+        - Cover image:
+        - Genre:
+        - Description/review:
+    validations:
+      required: false
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional notes
+      description: Anything else that may help with validation or import.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: This is not my personal playlist.
+          required: true
+        - label: The list has a public or verifiable source.
+          required: true
+        - label: I understand that suggesting a list does not guarantee it will be added.
+          required: true
